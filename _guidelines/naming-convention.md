@@ -12,6 +12,7 @@ Dùng chữ thường, nối bằng dấu gạch ngang `-`, không dấu, không
 
 | Loại tài liệu | Format tên file | Ví dụ |
 |---|---|---|
+| Project Overview | `project-overview.md` | `project-overview.md` |
 | BRD | `BRD.md` | `BRD.md` |
 | SRS (Master) | `SRS.md` | `SRS.md` |
 | SRS (chi tiết từng chức năng) | `FR-[số]-ten-chuc-nang.md` | `FR-001-dang-nhap.md` |
