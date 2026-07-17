@@ -50,7 +50,7 @@ related_srs: [Link hoặc path tới SRS.md]
 
 | Sprint | Thời gian | Sprint Plan | Sprint Report |
 |---|---|---|---|
-| Sprint 01 | | [Link](../PM/sprints/sprint-01-plan.md) | [Link](../PM/sprints/sprint-01-report.md) |
+| Sprint 01 | | [Link](./sprints/sprint-01-plan.md) | [Link](./sprints/sprint-01-report.md) |
 
 # 5. Rủi ro & vấn đề (Risks & Issues)
 
