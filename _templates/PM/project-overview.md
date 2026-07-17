@@ -71,7 +71,7 @@ Ràng buộc kỹ thuật chi tiết: [SRS](../BA/SRS.md) mục 2.3.
 |---|---|---|
 | | [DD/MM/YYYY] | [Chưa bắt đầu / Đang chạy / Hoàn thành] |
 
-Kế hoạch chi tiết (sprint, nguồn lực): [Master Plan](./master-plan.md).
+Kế hoạch chi tiết (nguồn lực, timeline): [Master Plan](./master-plan.md).
 
 ## 7. Danh mục tài liệu (Index)
 

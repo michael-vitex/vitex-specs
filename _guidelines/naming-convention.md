@@ -16,15 +16,12 @@ Dùng chữ thường, nối bằng dấu gạch ngang `-`, không dấu, không
 | BRD | `BRD.md` | `BRD.md` |
 | SRS (Master) | `SRS.md` | `SRS.md` |
 | SRS (chi tiết từng chức năng) | `FR-[số]-ten-chuc-nang.md` | `FR-001-dang-nhap.md` |
-| Meeting memo | `YYYY-MM-DD-ten-cuoc-hop.md` *(dùng ISO format riêng cho tên file để sort đúng thứ tự)* | `2026-07-17-kickoff-meeting.md` |
 | Master Plan | `master-plan.md` | `master-plan.md` |
-| Sprint Plan | `sprint-[số]-plan.md` | `sprint-01-plan.md` |
-| Sprint Report | `sprint-[số]-report.md` | `sprint-01-report.md` |
 | Test Plan | `test-plan.md` | `test-plan.md` |
 | Test Case | `TC-[module]-[số].md` hoặc theo file nhóm | `TC-auth-001.md` |
-| Test Report | `test-report-sprint-[số].md` | `test-report-sprint-01.md` |
+| Test Report | `test-report-[số].md` | `test-report-01.md` |
 
-**Lưu ý:** tên file dùng `YYYY-MM-DD` (không phải `DD/MM/YYYY`) là ngoại lệ duy nhất — vì hệ điều hành sort file theo tên, dùng ISO format thì file mới nhất luôn nằm cuối danh sách. Format `DD/MM/YYYY` chỉ áp dụng **bên trong nội dung tài liệu**, không dùng để đặt tên file.
+**Lưu ý:** Format `DD/MM/YYYY` chỉ áp dụng **bên trong nội dung tài liệu**, không dùng để đặt tên file.
 
 ## Quy tắc đặt ID
 
@@ -42,7 +39,7 @@ Format: `[Role] Hành động - mô tả ngắn gọn`
 
 ```
 [BA] Update SRS - thêm flow thanh toán
-[PM] Create sprint-02-plan
+[PM] Update master-plan - cập nhật timeline
 [QA] Add test cases - module đăng nhập
 ```
 
