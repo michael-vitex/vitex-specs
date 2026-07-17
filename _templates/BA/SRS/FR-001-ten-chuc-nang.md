@@ -13,7 +13,7 @@ related_brd: [BR-ID tương ứng, VD: BR-001]
 
 # FR-001: [Tên chức năng]
 
-**Liên kết:** [SRS Master](../SRS.md) · BRD: [BR-001](../../BRD.md)
+**Liên kết:** [SRS Master](../SRS.md) · BRD: [BR-001](../BRD.md)
 
 ## Mô tả
 
