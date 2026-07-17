@@ -45,30 +45,23 @@ related_srs: [Link hoặc path tới SRS.md]
 ## 3.2 Công cụ & môi trường
 <!-- Repo, môi trường dev/staging/prod, công cụ quản lý task... -->
 
-# 4. Danh sách Sprint
-<!-- Link tới từng sprint plan/report, không viết chi tiết ở đây -->
-
-| Sprint | Thời gian | Sprint Plan | Sprint Report |
-|---|---|---|---|
-| Sprint 01 | | [Link](./sprints/sprint-01-plan.md) | [Link](./sprints/sprint-01-report.md) |
-
-# 5. Rủi ro & vấn đề (Risks & Issues)
+# 4. Rủi ro & vấn đề (Risks & Issues)
 
 | Rủi ro/Vấn đề | Mức độ ảnh hưởng | Giải pháp | Trạng thái |
 |---|---|---|---|
 | | | | |
 
-# 6. Kênh giao tiếp (Communication Plan)
+# 5. Kênh giao tiếp (Communication Plan)
 
-## 6.1 Họp định kỳ
+## 5.1 Họp định kỳ
 <!-- Loại họp, tần suất, thành phần tham gia -->
 
 | Loại họp | Tần suất | Thành phần |
 |---|---|---|
 | | | |
 
-## 6.2 Kênh báo cáo
+## 5.2 Kênh báo cáo
 <!-- Slack channel, email report, dashboard... -->
 
-# 7. Phụ lục
+# 6. Phụ lục
 <!-- Tài liệu tham khảo, hợp đồng, proposal liên quan -->

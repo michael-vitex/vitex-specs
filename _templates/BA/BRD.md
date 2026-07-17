@@ -72,4 +72,4 @@ last_updated: [DD/MM/YYYY]
 <!-- Thuật ngữ nghiệp vụ đặc thù, viết tắt cần giải thích -->
 
 ## 7.2 Tài liệu tham khảo
-<!-- Link tới tài liệu liên quan: hợp đồng, proposal, meeting note... -->
+<!-- Link tới tài liệu liên quan: hợp đồng, proposal... -->

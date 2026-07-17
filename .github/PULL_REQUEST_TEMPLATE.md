@@ -9,7 +9,7 @@ Ví dụ: [BA] Update SRS - thêm flow thanh toán
 <!-- Đánh dấu [x] vào role/tài liệu liên quan tới PR này -->
 
 - [ ] BA — BRD / SRS
-- [ ] PM — Master Plan / Sprint
+- [ ] PM — Master Plan
 - [ ] QA — Test Plan / Test Case / Test Report
 - [ ] Khác (guidelines, template, cấu hình repo...)
 
@@ -23,7 +23,7 @@ Ví dụ: [BA] Update SRS - thêm flow thanh toán
 
 ## Tài liệu liên quan
 
-<!-- Link tới các tài liệu bị ảnh hưởng hoặc cần đọc kèm: BRD, SRS, FR-xxx, meeting note... -->
+<!-- Link tới các tài liệu bị ảnh hưởng hoặc cần đọc kèm: BRD, SRS, FR-xxx... -->
 
 -
 
