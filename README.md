@@ -14,28 +14,29 @@ Template chuẩn để quản lý tài liệu dự án (BA / PM / QA) bằng Git
 .
 ├── CLAUDE.md                   # Hướng dẫn AI cách xử lý repo này
 ├── _templates/                 # Template gốc theo role — KHÔNG sửa trực tiếp
-│   ├── project-overview.md      # Tổng quan dự án — đầu mối chung cho mọi role
 │   ├── BA/
 │   │   ├── BRD.md
 │   │   ├── SRS.md               # Master/Overview
 │   │   └── SRS/
 │   │       └── FR-001-*.md      # Chi tiết từng chức năng
 │   ├── PM/
+│   │   ├── project-overview.md  # Tổng quan dự án — đầu mối chung cho mọi role
+│   │   └── master-plan.md
 │   └── QA/
 ├── _guidelines/
 │   ├── how-to-git.md            # Hướng dẫn dùng Git cho BA/Tester
 │   └── naming-convention.md     # Quy tắc đặt tên file
 └── docs/                        # Tài liệu thật của dự án
-    ├── project-overview.md      # Tổng quan dự án (điền đầu tiên khi khởi tạo)
     ├── BA/
     ├── PM/
+    │   └── project-overview.md  # Tổng quan dự án (PM điền đầu tiên khi khởi tạo)
     └── QA/
 ```
 
 ## Bắt đầu dự án mới
 
 1. Clone repo này về làm base cho dự án mới (xem `_guidelines/how-to-git.md` nếu chưa quen Git)
-2. Copy `_templates/project-overview.md` sang `docs/project-overview.md` và điền trước — đây là đầu mối tổng quan cho cả BA/PM/Dev
+2. Copy `_templates/PM/project-overview.md` sang `docs/PM/project-overview.md` và điền trước — đây là đầu mối tổng quan cho cả BA/PM/Dev
 3. Copy file cần dùng từ `_templates/[role]/` sang `docs/[role]/`, đổi tên theo `naming-convention.md`
 4. Điền nội dung theo hướng dẫn trong từng template
 5. Commit và push như bình thường

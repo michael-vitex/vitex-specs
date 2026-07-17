@@ -33,14 +33,14 @@ lặp và mâu thuẫn. Thiếu thông tin thì để [TBD], không tự bịa.
 
 <!-- 2-4 câu: dự án giải quyết vấn đề gì, đạt mục tiêu kinh doanh nào. Chi tiết đầy đủ xem BRD. -->
 
-Chi tiết: [BRD](./BA/BRD.md) mục 2 (Bối cảnh) & mục 3 (Yêu cầu nghiệp vụ).
+Chi tiết: [BRD](../BA/BRD.md) mục 2 (Bối cảnh) & mục 3 (Yêu cầu nghiệp vụ).
 
 ## 3. Phạm vi tóm tắt
 
 - **In-scope:** [tóm tắt 1-2 dòng những gì SẼ làm]
 - **Out-of-scope:** [tóm tắt 1-2 dòng những gì KHÔNG làm]
 
-Chi tiết đầy đủ: [BRD](./BA/BRD.md) mục 4 (Phạm vi giải pháp).
+Chi tiết đầy đủ: [BRD](../BA/BRD.md) mục 4 (Phạm vi giải pháp).
 
 ## 4. Các bên liên quan
 
@@ -63,7 +63,7 @@ Chi tiết đầy đủ: [BRD](./BA/BRD.md) mục 4 (Phạm vi giải pháp).
 | Tích hợp bên thứ ba | [TBD — VD: cổng thanh toán, SSO, API ngoài] |
 | Repo source code | [Link tới repo code — repo này chỉ chứa tài liệu] |
 
-Ràng buộc kỹ thuật chi tiết: [SRS](./BA/SRS.md) mục 2.3.
+Ràng buộc kỹ thuật chi tiết: [SRS](../BA/SRS.md) mục 2.3.
 
 ## 6. Timeline & milestone chính
 
@@ -71,7 +71,7 @@ Ràng buộc kỹ thuật chi tiết: [SRS](./BA/SRS.md) mục 2.3.
 |---|---|---|
 | | [DD/MM/YYYY] | [Chưa bắt đầu / Đang chạy / Hoàn thành] |
 
-Kế hoạch chi tiết (sprint, nguồn lực): [Master Plan](./PM/master-plan.md).
+Kế hoạch chi tiết (sprint, nguồn lực): [Master Plan](./master-plan.md).
 
 ## 7. Danh mục tài liệu (Index)
 
@@ -79,13 +79,13 @@ Kế hoạch chi tiết (sprint, nguồn lực): [Master Plan](./PM/master-plan.
 
 | Tài liệu | Vị trí | Phụ trách |
 |---|---|---|
-| BRD | [docs/BA/BRD.md](./BA/BRD.md) | BA |
-| SRS (Master) | [docs/BA/SRS.md](./BA/SRS.md) | BA |
-| SRS chi tiết (FR) | [docs/BA/SRS/](./BA/SRS/) | BA |
-| Master Plan | [docs/PM/master-plan.md](./PM/master-plan.md) | PM |
-| Tài liệu QA | [docs/QA/](./QA/) | QA |
-| Naming convention | [_guidelines/naming-convention.md](../_guidelines/naming-convention.md) | Chung |
-| Hướng dẫn Git | [_guidelines/how-to-git.md](../_guidelines/how-to-git.md) | Chung |
+| BRD | [docs/BA/BRD.md](../BA/BRD.md) | BA |
+| SRS (Master) | [docs/BA/SRS.md](../BA/SRS.md) | BA |
+| SRS chi tiết (FR) | [docs/BA/SRS/](../BA/SRS/) | BA |
+| Master Plan | [docs/PM/master-plan.md](./master-plan.md) | PM |
+| Tài liệu QA | [docs/QA/](../QA/) | QA |
+| Naming convention | [_guidelines/naming-convention.md](../../_guidelines/naming-convention.md) | Chung |
+| Hướng dẫn Git | [_guidelines/how-to-git.md](../../_guidelines/how-to-git.md) | Chung |
 
 ## 8. Ghi chú / Changelog
 
